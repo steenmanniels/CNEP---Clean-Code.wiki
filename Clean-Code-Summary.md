@@ -90,3 +90,17 @@ if (customer.isOfAge()) {
     // ...
 }
 ```
+
+## Kies één term per concept
+**FOUT**
+```
+customer.fetchName()
+customer.getAge()
+customer.retrieveOrders()
+```
+**GOED**
+```
+customer.getName()
+customer.getAge()
+customer.getOrders()
+```
