@@ -1,1 +1,1 @@
-Welcome to the CNEP---Clean-Code wiki!
+'Cheatsheets' voor Robert C. Martin's **Clean Code**
