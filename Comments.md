@@ -192,6 +192,7 @@ protected void onDraw(Canvas canvas) {
 
     mXAxisRenderer.renderAxisLabels(canvas);
 }
+```
 ### 9. 'Too much information' comments
 ```
 /**
