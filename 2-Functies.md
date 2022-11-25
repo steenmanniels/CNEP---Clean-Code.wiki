@@ -1,7 +1,7 @@
 # Principe 2 - Functies
 
 ## Houd functies klein
-Een functies is (idealiter) niet meer dan ~10 regels
+Een functies is (idealiter) niet meer dan ~10 regels 
 
 **FOUT**
 ```
